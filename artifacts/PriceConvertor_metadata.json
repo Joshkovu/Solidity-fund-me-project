@@ -1,0 +1,45 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"PriceConverter.sol": "PriceConvertor"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"PriceConverter.sol": {
+			"keccak256": "0x294ca12c1f48fa38185b6452939630482553097c0d284185292563d7ab38cdb4",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://31a28c2c72fcf8d352df556b8498b188454d410c4a773d5491d7a7b0d12e09e3",
+				"dweb:/ipfs/QmYjsCbCdSW1GnMGDcZZ8CVWrnCyfmfga1vmRs9BB89hhq"
+			]
+		}
+	},
+	"version": 1
+}
